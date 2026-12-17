@@ -108,5 +108,10 @@ Open **[http://127.0.0.1:5173/](http://127.0.0.1:5173/)** in your web browser.
 ---
 
 ## 5. Team
-- **Kritika Goyal**
-- **Ruchika Parashar**
+
+Built with heart, late-night energy, and incredible teamwork alongside two truly amazing teammates:
+
+- **Kritika Goyal** — An extraordinary teammate whose dedication, sharp thinking, and unwavering support kept the momentum strong from start to finish. Always ready to jump in, solve problems with calm clarity, and lift the whole team up.
+- **Ruchika Parashar** — A wonderfully creative and dependable teammate whose positivity, attention to detail, and collaborative spirit made every step of building this project a joy. Always bringing fresh energy and making hard challenges feel effortless.
+
+*Grateful to have built FloodWatch NDRF together — couldn't have asked for better teammates!* 🌟
