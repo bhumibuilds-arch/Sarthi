@@ -104,3 +104,9 @@ Open **[http://127.0.0.1:5173/](http://127.0.0.1:5173/)** in your web browser.
    - Scroll down to the **Rescue Support** section to show the suggested operational directive and the table of cut-off settlements.
    - Click **"Generate Report"** in the top navigation.
    - Show the official NDRF SITREP modal, click **"Download (.txt)"** to show instant file generation, and emphasize that the prototype is structured to connect seamlessly to live ISRO Bhuvan / Copernicus SAR data feeds.
+
+---
+
+## 5. Team
+- **Kritika Goyal**
+- **Ruchika Parashar**
