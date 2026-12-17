@@ -1,0 +1,975 @@
+{
+  "authorities": [
+    {
+      "id": "auth-assam",
+      "regionId": "assam",
+      "regionName": "Assam - Brahmaputra River Basin",
+      "department": "National Disaster Response Force (NDRF)",
+      "authorityName": "NDRF 1st Battalion Control Room (Patgaon, Guwahati)",
+      "email": "controlroom.1bn@ndrf.gov.in.demo",
+      "phone": "+91-361-280-5555",
+      "channels": {
+        "inApp": true,
+        "email": true,
+        "sms": true
+      },
+      "secondaryAuthority": "DDMA Morigaon & SEOC Dispur (Assam)"
+    },
+    {
+      "id": "auth-bihar",
+      "regionId": "bihar",
+      "regionName": "Bihar - Ganga & Gandak Confluence",
+      "department": "National Disaster Response Force (NDRF)",
+      "authorityName": "NDRF 9th Battalion Control Room (Bihta, Patna)",
+      "email": "controlroom.9bn@ndrf.gov.in.demo",
+      "phone": "+91-612-234-9999",
+      "channels": {
+        "inApp": true,
+        "email": true,
+        "sms": true
+      },
+      "secondaryAuthority": "BSDMA Patna & State EOC"
+    },
+    {
+      "id": "auth-odisha",
+      "regionId": "odisha",
+      "regionName": "Odisha - Mahanadi Delta",
+      "department": "National Disaster Response Force (NDRF)",
+      "authorityName": "NDRF 3rd Battalion Control Room (Mundali, Cuttack)",
+      "email": "controlroom.3bn@ndrf.gov.in.demo",
+      "phone": "+91-671-287-3333",
+      "channels": {
+        "inApp": true,
+        "email": true,
+        "sms": true
+      },
+      "secondaryAuthority": "ODRAF & SRC Odisha"
+    },
+    {
+      "id": "auth-kerala",
+      "regionId": "kerala",
+      "regionName": "Kerala - Periyar Basin",
+      "department": "National Disaster Response Force (NDRF)",
+      "authorityName": "NDRF Regional Response Center (Aluva / Ernakulam)",
+      "email": "rrc.aluva@ndrf.gov.in.demo",
+      "phone": "+91-484-262-1111",
+      "channels": {
+        "inApp": true,
+        "email": true,
+        "sms": true
+      },
+      "secondaryAuthority": "KSDMA & District Emergency Operations Centre"
+    }
+  ],
+  "incidents": [
+    {
+      "id": "INC-AS-DEMO-269",
+      "incidentKey": "demo-assam-nh715-breach-2026",
+      "regionId": "assam",
+      "regionName": "Assam - Brahmaputra River Basin",
+      "district": "Morigaon & Kaziranga Sector",
+      "title": "CRITICAL ALERT: High Inundation Surge & Potential NH-715 Road Blockage",
+      "severity": "High",
+      "category": "road_accessibility",
+      "description": "Fresh satellite telemetry indicates rapid water encroachment across Laharighat-Bhuragaon embankment. NH-715 arterial link at Km 44 at severe risk of flooding.",
+      "roadId": "rd-as-1",
+      "roadName": "NH-715 Kaziranga Arterial Link",
+      "roadStatus": "potentially_affected",
+      "isHumanVerified": false,
+      "verificationNote": "HUMAN VERIFICATION REQUIRED: Satellite optical/SAR intersection indicates ~0.6m water on highway shoulders. Ground police scout dispatched for physical confirmation.",
+      "detectionTime": "24 Oct 2026, 11:28 IST",
+      "timestamp": 1792821511730,
+      "status": "sent",
+      "assignedAuthority": {
+        "id": "auth-assam",
+        "name": "NDRF 1st Battalion Control Room (Patgaon, Guwahati)",
+        "email": "controlroom.1bn@ndrf.gov.in.demo",
+        "phone": "+91-361-280-5555"
+      },
+      "channels": {
+        "inApp": {
+          "status": "delivered",
+          "timestamp": "11:28 IST"
+        },
+        "email": {
+          "status": "demo_mode",
+          "message": "Demo Mode — External notifications are not configured"
+        },
+        "sms": {
+          "status": "demo_mode",
+          "message": "Demo Mode — External notifications are not configured"
+        }
+      },
+      "recommendedAction": "Immediate action: 1. Deploy 4 OBM rescue boats from Jagiroad. 2. Establish traffic diversion at Dharamtul junction. 3. Broadcast advisory to DDMA Morigaon.",
+      "acknowledgedBy": null,
+      "acknowledgedAt": null,
+      "resolvedAt": null,
+      "auditLog": [
+        {
+          "action": "Automated Alert Triggered by Simulation Engine",
+          "timestamp": "24 Oct 2026, 11:28 IST",
+          "details": "High severity threshold + critical road corridor exposure"
+        }
+      ]
+    },
+    {
+      "id": "INC-AS-DEMO-623",
+      "incidentKey": "demo-assam-nh715-breach-2026",
+      "regionId": "assam",
+      "regionName": "Assam - Brahmaputra River Basin",
+      "district": "Morigaon & Kaziranga Sector",
+      "title": "CRITICAL ALERT: High Inundation Surge & Potential NH-715 Road Blockage",
+      "severity": "High",
+      "category": "road_accessibility",
+      "description": "Fresh satellite telemetry indicates rapid water encroachment across Laharighat-Bhuragaon embankment. NH-715 arterial link at Km 44 at severe risk of flooding.",
+      "roadId": "rd-as-1",
+      "roadName": "NH-715 Kaziranga Arterial Link",
+      "roadStatus": "potentially_affected",
+      "isHumanVerified": false,
+      "verificationNote": "HUMAN VERIFICATION REQUIRED: Satellite optical/SAR intersection indicates ~0.6m water on highway shoulders. Ground police scout dispatched for physical confirmation.",
+      "detectionTime": "24 Oct 2026, 09:17 IST",
+      "timestamp": 1792813640029,
+      "status": "sent",
+      "assignedAuthority": {
+        "id": "auth-assam",
+        "name": "NDRF 1st Battalion Control Room (Patgaon, Guwahati)",
+        "email": "controlroom.1bn@ndrf.gov.in.demo",
+        "phone": "+91-361-280-5555"
+      },
+      "channels": {
+        "inApp": {
+          "status": "delivered",
+          "timestamp": "09:17 IST"
+        },
+        "email": {
+          "status": "demo_mode",
+          "message": "Demo Mode — External notifications are not configured"
+        },
+        "sms": {
+          "status": "demo_mode",
+          "message": "Demo Mode — External notifications are not configured"
+        }
+      },
+      "recommendedAction": "Immediate action: 1. Deploy 4 OBM rescue boats from Jagiroad. 2. Establish traffic diversion at Dharamtul junction. 3. Broadcast advisory to DDMA Morigaon.",
+      "acknowledgedBy": null,
+      "acknowledgedAt": null,
+      "resolvedAt": null,
+      "auditLog": [
+        {
+          "action": "Automated Alert Triggered by Simulation Engine",
+          "timestamp": "24 Oct 2026, 09:17 IST",
+          "details": "High severity threshold + critical road corridor exposure"
+        }
+      ]
+    },
+    {
+      "id": "INC-OD-9143",
+      "incidentKey": "odisha-road-rd-od-1",
+      "regionId": "odisha",
+      "regionName": "Odisha - Mahanadi Delta",
+      "district": "Cuttack & Kendrapada Sector",
+      "title": "ROAD ADVISORY: Potential Inundation on Naraj-Cuttack Embankment Road",
+      "severity": "Moderate",
+      "category": "road_accessibility",
+      "description": "Waterlogging in roadside culverts; monitoring Naraj barrage discharge.",
+      "roadId": "rd-od-1",
+      "roadName": "Naraj-Cuttack Embankment Road (OD-MDR-4)",
+      "roadStatus": "potentially_affected",
+      "isHumanVerified": false,
+      "verificationNote": "Waterlogging in roadside culverts; monitoring Naraj barrage discharge.",
+      "detectionTime": "24 Oct 2026, 09:13 IST",
+      "timestamp": 1792813435905,
+      "status": "sent",
+      "assignedAuthority": {
+        "id": "auth-odisha",
+        "name": "NDRF 3rd Battalion Control Room (Mundali, Cuttack)",
+        "email": "controlroom.3bn@ndrf.gov.in.demo",
+        "phone": "+91-671-287-3333"
+      },
+      "channels": {
+        "inApp": {
+          "status": "delivered",
+          "timestamp": "09:13 IST"
+        },
+        "email": {
+          "status": "demo_mode",
+          "message": "Demo Mode — External notifications are not configured"
+        },
+        "sms": {
+          "status": "demo_mode",
+          "message": "Demo Mode — External notifications are not configured"
+        }
+      },
+      "recommendedAction": "Precautionary Speed Limit: 30 km/h; monitor embankment",
+      "acknowledgedBy": null,
+      "acknowledgedAt": null,
+      "resolvedAt": null,
+      "auditLog": [
+        {
+          "action": "Incident Created & Dispatched",
+          "timestamp": "24 Oct 2026, 09:13 IST",
+          "details": "Initial satellite threshold trigger processed"
+        }
+      ]
+    },
+    {
+      "id": "INC-AS-DEMO-614",
+      "incidentKey": "demo-assam-nh715-breach-2026",
+      "regionId": "assam",
+      "regionName": "Assam - Brahmaputra River Basin",
+      "district": "Morigaon & Kaziranga Sector",
+      "title": "CRITICAL ALERT: High Inundation Surge & Potential NH-715 Road Blockage",
+      "severity": "High",
+      "category": "road_accessibility",
+      "description": "Fresh satellite telemetry indicates rapid water encroachment across Laharighat-Bhuragaon embankment. NH-715 arterial link at Km 44 at severe risk of flooding.",
+      "roadId": "rd-as-1",
+      "roadName": "NH-715 Kaziranga Arterial Link",
+      "roadStatus": "potentially_affected",
+      "isHumanVerified": false,
+      "verificationNote": "HUMAN VERIFICATION REQUIRED: Satellite optical/SAR intersection indicates ~0.6m water on highway shoulders. Ground police scout dispatched for physical confirmation.",
+      "detectionTime": "24 Oct 2026, 07:08 IST",
+      "timestamp": 1792805888285,
+      "status": "sent",
+      "assignedAuthority": {
+        "id": "auth-assam",
+        "name": "NDRF 1st Battalion Control Room (Patgaon, Guwahati)",
+        "email": "controlroom.1bn@ndrf.gov.in.demo",
+        "phone": "+91-361-280-5555"
+      },
+      "channels": {
+        "inApp": {
+          "status": "delivered",
+          "timestamp": "07:08 IST"
+        },
+        "email": {
+          "status": "demo_mode",
+          "message": "Demo Mode — External notifications are not configured"
+        },
+        "sms": {
+          "status": "demo_mode",
+          "message": "Demo Mode — External notifications are not configured"
+        }
+      },
+      "recommendedAction": "Immediate action: 1. Deploy 4 OBM rescue boats from Jagiroad. 2. Establish traffic diversion at Dharamtul junction. 3. Broadcast advisory to DDMA Morigaon.",
+      "acknowledgedBy": null,
+      "acknowledgedAt": null,
+      "resolvedAt": null,
+      "auditLog": [
+        {
+          "action": "Automated Alert Triggered by Simulation Engine",
+          "timestamp": "24 Oct 2026, 07:08 IST",
+          "details": "High severity threshold + critical road corridor exposure"
+        }
+      ]
+    },
+    {
+      "id": "INC-AS-DEMO-877",
+      "incidentKey": "demo-assam-nh715-breach-2026",
+      "regionId": "assam",
+      "regionName": "Assam - Brahmaputra River Basin",
+      "district": "Morigaon & Kaziranga Sector",
+      "title": "CRITICAL ALERT: High Inundation Surge & Potential NH-715 Road Blockage",
+      "severity": "High",
+      "category": "road_accessibility",
+      "description": "Fresh satellite telemetry indicates rapid water encroachment across Laharighat-Bhuragaon embankment. NH-715 arterial link at Km 44 at severe risk of flooding.",
+      "roadId": "rd-as-1",
+      "roadName": "NH-715 Kaziranga Arterial Link",
+      "roadStatus": "potentially_affected",
+      "isHumanVerified": false,
+      "verificationNote": "HUMAN VERIFICATION REQUIRED: Satellite optical/SAR intersection indicates ~0.6m water on highway shoulders. Ground police scout dispatched for physical confirmation.",
+      "detectionTime": "24 Oct 2026, 07:07 IST",
+      "timestamp": 1792805876992,
+      "status": "sent",
+      "assignedAuthority": {
+        "id": "auth-assam",
+        "name": "NDRF 1st Battalion Control Room (Patgaon, Guwahati)",
+        "email": "controlroom.1bn@ndrf.gov.in.demo",
+        "phone": "+91-361-280-5555"
+      },
+      "channels": {
+        "inApp": {
+          "status": "delivered",
+          "timestamp": "07:07 IST"
+        },
+        "email": {
+          "status": "demo_mode",
+          "message": "Demo Mode — External notifications are not configured"
+        },
+        "sms": {
+          "status": "demo_mode",
+          "message": "Demo Mode — External notifications are not configured"
+        }
+      },
+      "recommendedAction": "Immediate action: 1. Deploy 4 OBM rescue boats from Jagiroad. 2. Establish traffic diversion at Dharamtul junction. 3. Broadcast advisory to DDMA Morigaon.",
+      "acknowledgedBy": null,
+      "acknowledgedAt": null,
+      "resolvedAt": null,
+      "auditLog": [
+        {
+          "action": "Automated Alert Triggered by Simulation Engine",
+          "timestamp": "24 Oct 2026, 07:07 IST",
+          "details": "High severity threshold + critical road corridor exposure"
+        }
+      ]
+    },
+    {
+      "id": "INC-AS-1576",
+      "incidentKey": "assam-road-rd-as-2",
+      "regionId": "assam",
+      "regionName": "Assam - Brahmaputra River Basin",
+      "district": "Morigaon & Kaziranga Sector",
+      "title": "CRITICAL ACCESS: Confirmed Closure on SH-3 Laharighat Feeder Road",
+      "severity": "High",
+      "category": "road_accessibility",
+      "description": "Field verification confirmed by local police outpost: 0.85m standing water across 400m stretch near dyke breach. Route barricaded.",
+      "roadId": "rd-as-2",
+      "roadName": "SH-3 Laharighat Feeder Road (SH-3)",
+      "roadStatus": "confirmed_closed",
+      "isHumanVerified": true,
+      "verificationNote": "Field verification confirmed by local police outpost: 0.85m standing water across 400m stretch near dyke breach. Route barricaded.",
+      "detectionTime": "23 Oct 2026, 20:43 IST",
+      "timestamp": 1792768427841,
+      "status": "sent",
+      "assignedAuthority": {
+        "id": "auth-assam",
+        "name": "NDRF 1st Battalion Control Room (Patgaon, Guwahati)",
+        "email": "controlroom.1bn@ndrf.gov.in.demo",
+        "phone": "+91-361-280-5555"
+      },
+      "channels": {
+        "inApp": {
+          "status": "delivered",
+          "timestamp": "20:43 IST"
+        },
+        "email": {
+          "status": "demo_mode",
+          "message": "Demo Mode — External notifications are not configured"
+        },
+        "sms": {
+          "status": "demo_mode",
+          "message": "Demo Mode — External notifications are not configured"
+        }
+      },
+      "recommendedAction": "Critical Access Alert: Total closure; boat transfer only for relief operations",
+      "acknowledgedBy": null,
+      "acknowledgedAt": null,
+      "resolvedAt": null,
+      "auditLog": [
+        {
+          "action": "Incident Created & Dispatched",
+          "timestamp": "23 Oct 2026, 20:43 IST",
+          "details": "Initial satellite threshold trigger processed"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "23 Oct 2026, 20:43 IST",
+          "details": "Severity: High, Road: confirmed_closed"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 07:07 IST",
+          "details": "Severity: High, Road: confirmed_closed"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 07:07 IST",
+          "details": "Severity: High, Road: confirmed_closed"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 07:26 IST",
+          "details": "Severity: High, Road: confirmed_closed"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 07:26 IST",
+          "details": "Severity: High, Road: confirmed_closed"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 09:10 IST",
+          "details": "Severity: High, Road: confirmed_closed"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 09:10 IST",
+          "details": "Severity: High, Road: confirmed_closed"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 09:28 IST",
+          "details": "Severity: High, Road: confirmed_closed"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 09:28 IST",
+          "details": "Severity: High, Road: confirmed_closed"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 10:50 IST",
+          "details": "Severity: High, Road: confirmed_closed"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 10:50 IST",
+          "details": "Severity: High, Road: confirmed_closed"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 11:00 IST",
+          "details": "Severity: High, Road: confirmed_closed"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 11:00 IST",
+          "details": "Severity: High, Road: confirmed_closed"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 11:11 IST",
+          "details": "Severity: High, Road: confirmed_closed"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 11:11 IST",
+          "details": "Severity: High, Road: confirmed_closed"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 11:20 IST",
+          "details": "Severity: High, Road: confirmed_closed"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 11:20 IST",
+          "details": "Severity: High, Road: confirmed_closed"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 11:57 IST",
+          "details": "Severity: High, Road: confirmed_closed"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 11:57 IST",
+          "details": "Severity: High, Road: confirmed_closed"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 12:56 IST",
+          "details": "Severity: High, Road: confirmed_closed"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 12:56 IST",
+          "details": "Severity: High, Road: confirmed_closed"
+        }
+      ],
+      "lastUpdated": "24 Oct 2026, 12:56 IST"
+    },
+    {
+      "id": "INC-AS-5379",
+      "incidentKey": "assam-road-rd-as-1",
+      "regionId": "assam",
+      "regionName": "Assam - Brahmaputra River Basin",
+      "district": "Morigaon & Kaziranga Sector",
+      "title": "ROAD ADVISORY: Potential Inundation on NH-715 Kaziranga Arterial Link",
+      "severity": "Moderate",
+      "category": "road_accessibility",
+      "description": "Satellite optical/SAR boundary intersects Km 44-48. Water depth estimated at 0.4m-0.7m over road shoulders. Ground verification required.",
+      "roadId": "rd-as-1",
+      "roadName": "NH-715 Kaziranga Arterial Link (NH-715)",
+      "roadStatus": "potentially_affected",
+      "isHumanVerified": false,
+      "verificationNote": "Satellite optical/SAR boundary intersects Km 44-48. Water depth estimated at 0.4m-0.7m over road shoulders. Ground verification required.",
+      "detectionTime": "23 Oct 2026, 20:43 IST",
+      "timestamp": 1792768427702,
+      "status": "sent",
+      "assignedAuthority": {
+        "id": "auth-assam",
+        "name": "NDRF 1st Battalion Control Room (Patgaon, Guwahati)",
+        "email": "controlroom.1bn@ndrf.gov.in.demo",
+        "phone": "+91-361-280-5555"
+      },
+      "channels": {
+        "inApp": {
+          "status": "delivered",
+          "timestamp": "20:43 IST"
+        },
+        "email": {
+          "status": "demo_mode",
+          "message": "Demo Mode — External notifications are not configured"
+        },
+        "sms": {
+          "status": "demo_mode",
+          "message": "Demo Mode — External notifications are not configured"
+        }
+      },
+      "recommendedAction": "High Priority: Deploy road warning signs; pre-position diversion via Morigaon-Jagiroad bypass",
+      "acknowledgedBy": null,
+      "acknowledgedAt": null,
+      "resolvedAt": null,
+      "auditLog": [
+        {
+          "action": "Incident Created & Dispatched",
+          "timestamp": "23 Oct 2026, 20:43 IST",
+          "details": "Initial satellite threshold trigger processed"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "23 Oct 2026, 20:43 IST",
+          "details": "Severity: Moderate, Road: potentially_affected"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 07:07 IST",
+          "details": "Severity: Moderate, Road: potentially_affected"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 07:07 IST",
+          "details": "Severity: Moderate, Road: potentially_affected"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 07:26 IST",
+          "details": "Severity: Moderate, Road: potentially_affected"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 07:26 IST",
+          "details": "Severity: Moderate, Road: potentially_affected"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 09:10 IST",
+          "details": "Severity: Moderate, Road: potentially_affected"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 09:10 IST",
+          "details": "Severity: Moderate, Road: potentially_affected"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 09:28 IST",
+          "details": "Severity: Moderate, Road: potentially_affected"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 09:28 IST",
+          "details": "Severity: Moderate, Road: potentially_affected"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 10:50 IST",
+          "details": "Severity: Moderate, Road: potentially_affected"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 10:50 IST",
+          "details": "Severity: Moderate, Road: potentially_affected"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 11:00 IST",
+          "details": "Severity: Moderate, Road: potentially_affected"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 11:00 IST",
+          "details": "Severity: Moderate, Road: potentially_affected"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 11:11 IST",
+          "details": "Severity: Moderate, Road: potentially_affected"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 11:11 IST",
+          "details": "Severity: Moderate, Road: potentially_affected"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 11:20 IST",
+          "details": "Severity: Moderate, Road: potentially_affected"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 11:20 IST",
+          "details": "Severity: Moderate, Road: potentially_affected"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 11:57 IST",
+          "details": "Severity: Moderate, Road: potentially_affected"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 11:57 IST",
+          "details": "Severity: Moderate, Road: potentially_affected"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 12:56 IST",
+          "details": "Severity: Moderate, Road: potentially_affected"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 12:56 IST",
+          "details": "Severity: Moderate, Road: potentially_affected"
+        }
+      ],
+      "lastUpdated": "24 Oct 2026, 12:56 IST"
+    },
+    {
+      "id": "INC-AS-9065",
+      "incidentKey": "assam-flood-high-severity",
+      "regionId": "assam",
+      "regionName": "Assam - Brahmaputra River Basin",
+      "district": "Morigaon & Kaziranga Sector",
+      "title": "High Flood Inundation Alert — Morigaon & Kaziranga Sector",
+      "severity": "High",
+      "category": "flood_inundation",
+      "description": "Automated detection: Satellite SAR thresholding indicates 482.6 km² inundated. Basin: Brahmaputra River & Kopili Confluence.",
+      "roadId": null,
+      "roadName": null,
+      "roadStatus": "open",
+      "isHumanVerified": false,
+      "verificationNote": "Space-based preliminary threshold. Ground reconnaissance required.",
+      "detectionTime": "23 Oct 2026, 20:43 IST",
+      "timestamp": 1792768427535,
+      "status": "sent",
+      "assignedAuthority": {
+        "id": "auth-assam",
+        "name": "NDRF 1st Battalion Control Room (Patgaon, Guwahati)",
+        "email": "controlroom.1bn@ndrf.gov.in.demo",
+        "phone": "+91-361-280-5555"
+      },
+      "channels": {
+        "inApp": {
+          "status": "delivered",
+          "timestamp": "20:43 IST"
+        },
+        "email": {
+          "status": "demo_mode",
+          "message": "Demo Mode — External notifications are not configured"
+        },
+        "sms": {
+          "status": "demo_mode",
+          "message": "Demo Mode — External notifications are not configured"
+        }
+      },
+      "recommendedAction": "High water surge in low-lying char areas. 12 riverine hamlets isolated. Deploy motorized inflatable craft from Jagiroad staging depot immediately.",
+      "acknowledgedBy": null,
+      "acknowledgedAt": null,
+      "resolvedAt": null,
+      "auditLog": [
+        {
+          "action": "Incident Created & Dispatched",
+          "timestamp": "23 Oct 2026, 20:43 IST",
+          "details": "Initial satellite threshold trigger processed"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "23 Oct 2026, 20:43 IST",
+          "details": "Severity: High, Road: open"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 07:07 IST",
+          "details": "Severity: High, Road: open"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 07:07 IST",
+          "details": "Severity: High, Road: open"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 07:26 IST",
+          "details": "Severity: High, Road: open"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 07:26 IST",
+          "details": "Severity: High, Road: open"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 09:10 IST",
+          "details": "Severity: High, Road: open"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 09:10 IST",
+          "details": "Severity: High, Road: open"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 09:28 IST",
+          "details": "Severity: High, Road: open"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 09:28 IST",
+          "details": "Severity: High, Road: open"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 10:50 IST",
+          "details": "Severity: High, Road: open"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 10:50 IST",
+          "details": "Severity: High, Road: open"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 11:00 IST",
+          "details": "Severity: High, Road: open"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 11:00 IST",
+          "details": "Severity: High, Road: open"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 11:11 IST",
+          "details": "Severity: High, Road: open"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 11:11 IST",
+          "details": "Severity: High, Road: open"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 11:20 IST",
+          "details": "Severity: High, Road: open"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 11:20 IST",
+          "details": "Severity: High, Road: open"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 11:57 IST",
+          "details": "Severity: High, Road: open"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 11:57 IST",
+          "details": "Severity: High, Road: open"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 12:56 IST",
+          "details": "Severity: High, Road: open"
+        },
+        {
+          "action": "Updated with latest telemetry",
+          "timestamp": "24 Oct 2026, 12:56 IST",
+          "details": "Severity: High, Road: open"
+        }
+      ],
+      "lastUpdated": "24 Oct 2026, 12:56 IST"
+    },
+    {
+      "id": "INC-AS-DEMO-942",
+      "incidentKey": "demo-assam-nh715-breach-2026",
+      "regionId": "assam",
+      "regionName": "Assam - Brahmaputra River Basin",
+      "district": "Morigaon & Kaziranga Sector",
+      "title": "CRITICAL ALERT: High Inundation Surge & Potential NH-715 Road Blockage",
+      "severity": "High",
+      "category": "road_accessibility",
+      "description": "Fresh satellite telemetry indicates rapid water encroachment across Laharighat-Bhuragaon embankment. NH-715 arterial link at Km 44 at severe risk of flooding.",
+      "roadId": "rd-as-1",
+      "roadName": "NH-715 Kaziranga Arterial Link",
+      "roadStatus": "potentially_affected",
+      "isHumanVerified": false,
+      "verificationNote": "HUMAN VERIFICATION REQUIRED: Satellite optical/SAR intersection indicates ~0.6m water on highway shoulders. Ground police scout dispatched for physical confirmation.",
+      "detectionTime": "23 Oct 2026, 17:37 IST",
+      "timestamp": 1792757280127,
+      "status": "resolved",
+      "assignedAuthority": {
+        "id": "auth-assam",
+        "name": "NDRF 1st Battalion Control Room (Patgaon, Guwahati)",
+        "email": "controlroom.1bn@ndrf.gov.in.demo",
+        "phone": "+91-361-280-5555"
+      },
+      "channels": {
+        "inApp": {
+          "status": "delivered",
+          "timestamp": "17:37 IST"
+        },
+        "email": {
+          "status": "demo_mode",
+          "message": "Demo Mode — External notifications are not configured"
+        },
+        "sms": {
+          "status": "demo_mode",
+          "message": "Demo Mode — External notifications are not configured"
+        }
+      },
+      "recommendedAction": "Immediate action: 1. Deploy 4 OBM rescue boats from Jagiroad. 2. Establish traffic diversion at Dharamtul junction. 3. Broadcast advisory to DDMA Morigaon.",
+      "acknowledgedBy": "Inspector K. Baruah",
+      "acknowledgedAt": "17:41 IST",
+      "resolvedAt": "17:42 IST",
+      "auditLog": [
+        {
+          "action": "Automated Alert Triggered by Simulation Engine",
+          "timestamp": "23 Oct 2026, 17:37 IST",
+          "details": "High severity threshold + critical road corridor exposure"
+        },
+        {
+          "action": "Acknowledged",
+          "timestamp": "17:41 IST",
+          "officer": "Inspector K. Baruah"
+        },
+        {
+          "action": "Resolved",
+          "timestamp": "17:42 IST",
+          "note": "Water cleared. Traffic resumed."
+        }
+      ],
+      "resolutionNote": "Water cleared. Traffic resumed."
+    },
+    {
+      "id": "INC-AS-01",
+      "incidentKey": "assam-flood-surge-bhuragaon",
+      "regionId": "assam",
+      "regionName": "Assam - Brahmaputra River Basin",
+      "district": "Morigaon & Kaziranga Sector",
+      "title": "High Flood Inundation Surge — Morigaon Diara Sector",
+      "severity": "High",
+      "category": "flood_surge",
+      "description": "Satellite SAR analysis shows 482.6 km² flood inundation with river gauge 1.84m above danger level.",
+      "roadId": "rd-as-1",
+      "roadName": "NH-715 Kaziranga Arterial Link",
+      "roadStatus": "potentially_affected",
+      "isHumanVerified": false,
+      "verificationNote": "Satellite anomaly detected over Km 42-46. Ground scout verification required before declaring total highway closure.",
+      "detectionTime": "23 Oct 2026, 06:30 IST",
+      "timestamp": 1792744200000,
+      "status": "sent",
+      "assignedAuthority": {
+        "id": "auth-assam",
+        "name": "NDRF 1st Battalion Control Room (Guwahati)",
+        "email": "controlroom.1bn@ndrf.gov.in.demo",
+        "phone": "+91-361-280-5555"
+      },
+      "channels": {
+        "inApp": {
+          "status": "delivered",
+          "timestamp": "06:30:12 IST"
+        },
+        "email": {
+          "status": "demo_mode",
+          "message": "Demo Mode — External notifications are not configured"
+        },
+        "sms": {
+          "status": "demo_mode",
+          "message": "Demo Mode — External notifications are not configured"
+        }
+      },
+      "recommendedAction": "Pre-position 8 IRBs at Jagiroad; dispatch scout team to verify NH-715 culvert clearance.",
+      "acknowledgedBy": "Sub-Inspector R. Sharma (NDRF 1st Bn)",
+      "acknowledgedAt": "06:45 IST",
+      "resolvedAt": null
+    },
+    {
+      "id": "INC-AS-02",
+      "incidentKey": "assam-road-blockage-sh3",
+      "regionId": "assam",
+      "regionName": "Assam - Brahmaputra River Basin",
+      "district": "Morigaon Sector",
+      "title": "Potential Road Submergence — SH-3 Laharighat Access Route",
+      "severity": "High",
+      "category": "road_accessibility",
+      "description": "Water overflowing embankment across rural feeder corridor SH-3 between Laharighat and Bhuragaon.",
+      "roadId": "rd-as-2",
+      "roadName": "SH-3 Laharighat Feeder Road",
+      "roadStatus": "confirmed_closed",
+      "isHumanVerified": true,
+      "verificationNote": "Field team confirmed 0.8m standing water over 350m pavement stretch. Route barricaded by local police.",
+      "detectionTime": "23 Oct 2026, 07:15 IST",
+      "timestamp": 1792746900000,
+      "status": "acknowledged",
+      "assignedAuthority": {
+        "id": "auth-assam",
+        "name": "NDRF 1st Battalion & DDMA Morigaon",
+        "email": "controlroom.1bn@ndrf.gov.in.demo",
+        "phone": "+91-361-280-5555"
+      },
+      "channels": {
+        "inApp": {
+          "status": "delivered",
+          "timestamp": "07:15:05 IST"
+        },
+        "email": {
+          "status": "demo_mode",
+          "message": "Demo Mode — External notifications are not configured"
+        },
+        "sms": {
+          "status": "demo_mode",
+          "message": "Demo Mode — External notifications are not configured"
+        }
+      },
+      "recommendedAction": "Reroute rescue vehicles via Mayong high ground route; boats required for hamlet access.",
+      "acknowledgedBy": "DDMA Emergency Duty Officer",
+      "acknowledgedAt": "07:28 IST",
+      "resolvedAt": null
+    },
+    {
+      "id": "INC-BH-01",
+      "incidentKey": "bihar-diara-island-isolation",
+      "regionId": "bihar",
+      "regionName": "Bihar - Ganga & Gandak Confluence",
+      "district": "Patna & Vaishali Sector",
+      "title": "Critical Diara Island Isolation & High Flood Risk",
+      "severity": "High",
+      "category": "flood_surge",
+      "description": "Raghopur Diara surrounding channels inundated with Ganga water exceeding 50.8m gauge mark.",
+      "roadId": "rd-bh-1",
+      "roadName": "Raghopur Pontoon Bridge Link",
+      "roadStatus": "confirmed_closed",
+      "isHumanVerified": true,
+      "verificationNote": "Pontoon bridge dismantled by PWD due to high discharge velocity.",
+      "detectionTime": "23 Oct 2026, 08:45 IST",
+      "timestamp": 1792752300000,
+      "status": "sent",
+      "assignedAuthority": {
+        "id": "auth-bihar",
+        "name": "NDRF 9th Battalion (Bihta, Patna)",
+        "email": "controlroom.9bn@ndrf.gov.in.demo",
+        "phone": "+91-612-234-9999"
+      },
+      "channels": {
+        "inApp": {
+          "status": "delivered",
+          "timestamp": "08:45:08 IST"
+        },
+        "email": {
+          "status": "demo_mode",
+          "message": "Demo Mode — External notifications are not configured"
+        },
+        "sms": {
+          "status": "demo_mode",
+          "message": "Demo Mode — External notifications are not configured"
+        }
+      },
+      "recommendedAction": "Deploy deep-water rescue boats from Digha Ghat; commence precautionary evacuation of vulnerable elders.",
+      "acknowledgedBy": null,
+      "acknowledgedAt": null,
+      "resolvedAt": null
+    }
+  ],
+  "fieldReports": []
+}
